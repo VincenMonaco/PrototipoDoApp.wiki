@@ -3,4 +3,4 @@ Data de lançamento
 por que foi descontinuado?
 Gameplay Info.
 ETC...
-o jogo Duck nucken
+o jogo Duke Nukem
