@@ -1,6 +1,14 @@
-### Image Class
+### Image 
  
  Utilizado para expor as imagens do jogo, fases, personagens e etc.
+
+### Appbar
+
+ Para barra de pesquisa
+
+### Text
+
+ Para todo texto utilizado nas guias
 
 ### TabController
 
