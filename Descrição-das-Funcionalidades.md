@@ -1,21 +1,28 @@
-### 1. Página Inicial:
-   - Ao abrir o aplicativo, o usuário será direcionado para a página inicial.
-   - Aqui, encontrará informações gerais sobre o jogo *Duke Nukem 3D*.
+*Duke Nukem 3D: Guia Definitivo*
 
-### 2. Abas de Informações:
-   - Arrastando a tela para o lado, o usuário poderá acessar outras abas contendo diferentes informações do jogo.
-   - Essas abas incluem:
-     - *Imagens*: Contém imagens relacionadas ao jogo.
-     - *Curiosidades*: Detalhes interessantes sobre a desenvolvedora do jogo.
-     - *Razões para Descontinuação*: Informações sobre por que o jogo foi descontinuado.
-     - *Detalhes de Jogabilidade*: Aspectos relacionados à jogabilidade do jogo.
+O aplicativo "Duke Nukem 3D: Guia Definitivo" é será uma ferramenta essencial para todos os fãs e jogadores do jogo de tiro em primeira pessoa, Duke Nukem 3D. Com uma interface intuitiva e repleta de recursos, este aplicativo oferece informações detalhadas, curiosidades e dicas para jogar o jogo Duke Nukem.
 
-### 3. Navegação Rápida:
-   - O usuário também pode clicar diretamente no ícone da página desejada, sem a necessidade de arrastar a tela.
-   - Cada aba terá um texto no canto superior esquerdo indicando em qual página o usuário está.
-   - As abas serão representadas por um ícone correspondente à informação que elas contêm. Por exemplo:
-     - A aba de *Imagens* poderá ter um ícone de câmera ou um que se assemelha a fotos.
+*Recursos Principais:*
 
-### 4. Sistema de Categoria:
-   - Cada página também terá um sistema de categoria para dividir e separar as informações do jogo.
-   - Por exemplo, na categoria "Masmorra" na página "Imagens", só terá imagens das masmorras do jogo.
+1. *Visão Geral do Jogo*:
+   - Explore uma introdução completa ao universo de Duke Nukem 3D.
+   - Saiba sobre a história, personagens e o contexto do jogo.
+
+2. *Episódios e Missões*:
+   - Detalhes sobre os quatro episódios do jogo.
+   - Informações sobre as missões, objetivos e inimigos encontrados em cada nível.
+
+3. *Curiosidades e Bastidores*:
+   - Descubra fatos interessantes sobre o desenvolvimento do jogo.
+   - Conheça os criadores.
+
+4. *Galeria de Imagens*:
+   - Explore uma coleção de imagens do jogo, incluindo capturas de tela e arte conceitual.
+
+5. *Trilha Sonora*:
+   - músicas icônicas do jogo, compostas por Lee Jackson.
+
+
+6. *Dicas e Estratégias*:
+   - Aprenda táticas para enfrentar os inimigos e chefes.
+   - Domine o uso das armas e itens especiais.
